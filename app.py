@@ -157,7 +157,7 @@ with st.sidebar:
     resolution = st.selectbox("Resolution (m)", [10, 20, 60], index=0)
 
     st.header("Output")
-    out_folder = st.text_input("Download folder", value="s2_downloads",
+    out_folder = st.text_input("Download name", value="s2_downloads",
                                help="Files are named <foldername>_<date>.tif")
 
 
